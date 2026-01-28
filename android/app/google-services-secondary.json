@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "724220237918",
+    "project_id": "foodpanda-14797",
+    "storage_bucket": "foodpanda-14797.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724220237918:android:17bf2f0c085acff4187ccf",
+        "android_client_info": {
+          "package_name": "com.company.foodpanda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0fXcmYDiZZdWz-UQGFGwA4UQQERVoecE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724220237918:android:e799c3cf7f4a73ef187ccf",
+        "android_client_info": {
+          "package_name": "com.example.foodpanda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0fXcmYDiZZdWz-UQGFGwA4UQQERVoecE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

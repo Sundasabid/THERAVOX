@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "484871423681",
+    "project_id": "lumspaglu",
+    "storage_bucket": "lumspaglu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484871423681:android:726b3a0927091ff50e3640",
+        "android_client_info": {
+          "package_name": "com.example.theravoxapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "484871423681-rsijqep2enuess8277lp268ok7p8g6u1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZBwtTxisNypsc-q4z3MhtRwjfej6XBEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "484871423681-rsijqep2enuess8277lp268ok7p8g6u1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "484871423681-mvg9hkeo6koauoh5lfspvehj8fv45jl1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.theravoxapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
